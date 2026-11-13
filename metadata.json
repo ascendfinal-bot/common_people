@@ -1,0 +1,6 @@
+{
+  "name": "Common People, Common AI: Personalised Problem Solver",
+  "description": "Personalised problem solver for scholarships, government benefits, certificates, banking, and college/civic matters in multiple languages with Google Search grounding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

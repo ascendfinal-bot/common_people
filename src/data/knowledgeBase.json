@@ -1,0 +1,192 @@
+[
+  {
+    "id": "nsp-post-matric",
+    "category": "scholarship",
+    "name": "National Scholarship Portal (NSP) Post-Matric Scholarship",
+    "who_is_eligible": "Students belonging to SC/ST/OBC/Minority categories studying in Class 11 up to Post-Graduation. Family annual income must be below ₹2.5 Lakhs (for SC/ST) or ₹1 Lakh (for OBC/Minority). Minimum 50% marks in previous final exam.",
+    "documents_needed": [
+      "Aadhaar Card",
+      "Income Certificate issued by competent authority (Tehsildar/Revenue Officer)",
+      "Caste / Community Certificate",
+      "Previous year marksheet / passing certificate",
+      "Bank passbook in student's name (seeded with Aadhaar for DBT)",
+      "Fee receipt / Admission confirmation letter",
+      "Bonafide student certificate from institution"
+    ],
+    "how_to_apply": "1. Visit the official National Scholarship Portal (scholarships.gov.in).\n2. Register as a new user using mobile number and Aadhaar e-KYC.\n3. Log in with credentials and fill out the Post-Matric Scholarship application form.\n4. Upload scanned copies of required documents.\n5. Submit and submit the printed copy to your institution nodal officer.",
+    "official_link": "https://scholarships.gov.in",
+    "last_verified": "2026-11-01",
+    "source_url": "https://scholarships.gov.in",
+    "latest_update_note": "Verified active portal on official Ministry of Education & MeitY domain."
+  },
+  {
+    "id": "state-merit-scholarship",
+    "category": "scholarship",
+    "name": "State Higher Education Merit & Post-Matric Scholarships",
+    "who_is_eligible": "Domicile students enrolled in professional or degree courses (Engineering, Medical, Arts, Commerce, Science) with at least 60% aggregate marks. Family annual income below ₹2.5 to ₹5 Lakhs depending on state quota.",
+    "documents_needed": [
+      "State Domicile / Residence Certificate",
+      "Income Certificate from Tehsildar",
+      "12th / Graduation Marksheet",
+      "Current year College ID and Fee Receipt",
+      "Aadhaar-seeded Bank Account"
+    ],
+    "how_to_apply": "1. Visit the National Schemes Portal (myscheme.gov.in) or National Portal of India Services (india.gov.in/services) and select your state's scholarship portal (e.g. SSP Karnataka, MahaDBT, UP Scholarship).\n2. Create a student login using Aadhaar authentication.\n3. Fill in course and bank details and upload verified certificates.\n4. Submit online and track verification status.",
+    "official_link": "https://www.myscheme.gov.in",
+    "last_verified": "2026-11-01",
+    "source_url": "https://www.myscheme.gov.in",
+    "latest_update_note": "Verified via National Schemes Portal (myScheme, MeitY)."
+  },
+  {
+    "id": "income-certificate",
+    "category": "government document",
+    "name": "Official Income Certificate (State Revenue Services)",
+    "who_is_eligible": "Any citizen requiring proof of annual family income for scholarships, fee concessions, government welfare schemes, or quota admissions.",
+    "documents_needed": [
+      "Aadhaar Card of applicant and parent/guardian",
+      "Self-declaration / Income affidavit attested by Notary or local authority",
+      "Salary slip (for salaried) or certificate from local revenue officer / Ward Councillor (for daily wage / informal sector)",
+      "Ration Card or recent Electricity Bill",
+      "Passport size photograph"
+    ],
+    "how_to_apply": "1. Visit the National ServicePlus Portal (serviceonline.gov.in) or National Portal of India Services (india.gov.in/services) to locate your state e-District portal or nearest Common Service Centre (CSC).\n2. Fill out the Income Certificate online form.\n3. Upload identity, address, and proof of income.\n4. Pay nominal fee (₹20-50).\n5. Local Patwari/Revenue Inspector verifies details. Download QR-coded digital certificate within 7-14 days.",
+    "official_link": "https://serviceonline.gov.in",
+    "last_verified": "2026-11-01",
+    "source_url": "https://serviceonline.gov.in",
+    "latest_update_note": "Verified active portal link on ServicePlus (NIC, Government of India)."
+  },
+  {
+    "id": "caste-certificate",
+    "category": "government document",
+    "name": "Community / Caste Certificate (SC/ST/OBC/EWS)",
+    "who_is_eligible": "Citizens belonging to notified Scheduled Castes, Scheduled Tribes, Other Backward Classes, or Economically Weaker Sections residing in the state.",
+    "documents_needed": [
+      "Aadhaar Card",
+      "School Leaving Certificate (TC) showing caste/community",
+      "Paternal relative's caste certificate or revenue land records showing lineage",
+      "Notarized self-declaration affidavit",
+      "Address proof (Ration Card / Voter ID / Electricity bill)"
+    ],
+    "how_to_apply": "1. Access your state e-District / ServicePlus portal via serviceonline.gov.in (or india.gov.in/services) or visit your local CSC / Tehsildar office.\n2. Submit the caste certificate application with family lineage proof.\n3. Revenue field officer verifies community standing.\n4. Digitally signed certificate is issued online for lifetime or specified validity.",
+    "official_link": "https://serviceonline.gov.in",
+    "last_verified": "2026-11-01",
+    "source_url": "https://serviceonline.gov.in",
+    "latest_update_note": "Verified active portal link on ServicePlus (NIC, Government of India)."
+  },
+  {
+    "id": "domicile-certificate",
+    "category": "government document",
+    "name": "Residential / Domicile Certificate",
+    "who_is_eligible": "Individuals who have continuously resided in the state for the prescribed duration (usually 5 to 7 years) seeking state quota admissions, scholarship domicile proof, or government employment.",
+    "documents_needed": [
+      "Aadhaar Card",
+      "School continuous study certificates (1st standard to 10th/12th grade)",
+      "Electricity bill / Land ownership document / Registered rent agreement",
+      "Self-declaration affidavit"
+    ],
+    "how_to_apply": "1. Apply via your state's online citizen services portal or nearest Gram Panchayat / CSC kiosk.\n2. Upload education certificates proving continuous stay.\n3. Download digitally authenticated certificate upon approval.",
+    "official_link": "https://serviceonline.gov.in",
+    "last_verified": "2026-11-01",
+    "source_url": "https://serviceonline.gov.in",
+    "latest_update_note": "Verified active portal link on ServicePlus (NIC, Government of India)."
+  },
+  {
+    "id": "jan-dhan-account",
+    "category": "banking",
+    "name": "Pradhan Mantri Jan Dhan Yojana (PMJDY) Basic Bank Account",
+    "who_is_eligible": "Any Indian citizen aged 10 years or above who does not have an existing bank account. Zero minimum balance, free RuPay debit card, and direct benefit transfer (DBT) support.",
+    "documents_needed": [
+      "Aadhaar Card (or Voter ID, Driving Licence, PAN card)",
+      "Two passport-size photographs",
+      "Address proof if current address differs from Aadhaar"
+    ],
+    "how_to_apply": "1. Visit any commercial bank branch (SBI, PNB, Canara, Bank of Baroda, etc.) or Bank Mitra kiosk.\n2. Complete the PMJDY account opening form.\n3. Provide biometric KYC or original Aadhaar copy.\n4. Receive free RuPay debit card and passbook.",
+    "official_link": "https://pmjdy.gov.in",
+    "last_verified": "2026-11-01",
+    "source_url": "https://pmjdy.gov.in",
+    "latest_update_note": "Verified active portal of Department of Financial Services, Ministry of Finance."
+  },
+  {
+    "id": "mudra-loan",
+    "category": "banking",
+    "name": "PMMY Pradhan Mantri Mudra Loan (JanSamarth Portal)",
+    "who_is_eligible": "Small business owners, artisans, shopkeepers, service providers, and startups seeking collateral-free business loans up to ₹10 Lakhs (Shishu up to ₹50k, Kishore up to ₹5L, Tarun up to ₹10L).",
+    "documents_needed": [
+      "Identity Proof (Aadhaar, Voter ID, PAN)",
+      "Address Proof (Utility bill, Aadhaar)",
+      "Business establishment / Udyam registration (if available)",
+      "Project cost estimates and quotations of machinery/stock",
+      "Passport-size photographs"
+    ],
+    "how_to_apply": "1. Visit the official JanSamarth National Portal (jansamarth.in) for Government Sponsored Credit Schemes.\n2. Check eligibility and fill out the online PMMY Mudra Loan application.\n3. Compare offers and choose your preferred lending bank.\n4. Track loan processing and digital approval online.",
+    "official_link": "https://www.jansamarth.in",
+    "last_verified": "2026-11-01",
+    "source_url": "https://www.jansamarth.in",
+    "latest_update_note": "Verified official national application portal (JanSamarth) for Mudra loans."
+  },
+  {
+    "id": "college-migration",
+    "category": "college issue",
+    "name": "University Grants Commission (UGC) Student Services & Migration",
+    "who_is_eligible": "College and university students who have completed or discontinued a course and require migration, transcript, or transfer credentials for higher studies.",
+    "documents_needed": [
+      "No Dues Clearance Certificate from college departments",
+      "Marksheet / Provisional Degree Certificate",
+      "Transfer Certificate (TC) issued by college",
+      "Online fee payment receipt"
+    ],
+    "how_to_apply": "1. Visit the official UGC portal (ugc.gov.in) or your university's Samarth eGov student portal (samarth.edu.in).\n2. Navigate to Student Services / Examination Branch.\n3. Submit Migration application with No Dues certificate.\n4. Receive digital migration certificate or physical copy.",
+    "official_link": "https://www.ugc.gov.in",
+    "last_verified": "2026-11-01",
+    "source_url": "https://www.ugc.gov.in",
+    "latest_update_note": "Verified active official portal of University Grants Commission, Government of India."
+  },
+  {
+    "id": "college-revaluation",
+    "category": "college issue",
+    "name": "University Examination Re-valuation & Grievance Portal",
+    "who_is_eligible": "Students unsatisfied with semester examination grading who wish to request answer script photocopy, re-totalling, or re-valuation within university deadline.",
+    "documents_needed": [
+      "Semester grade card / result marksheet copy",
+      "Student ID card",
+      "Re-valuation fee payment receipt"
+    ],
+    "how_to_apply": "1. Check your university examination portal or the UGC e-Samadhaan student grievance portal (samadhaan.ugc.ac.in).\n2. Apply within 15-30 days of result announcement.\n3. Pay fee per subject online.\n4. Track revised evaluation status.",
+    "official_link": "https://samadhaan.ugc.ac.in",
+    "last_verified": "2026-11-01",
+    "source_url": "https://samadhaan.ugc.ac.in",
+    "latest_update_note": "Verified active official UGC e-Samadhaan Student Grievance Redressal Portal."
+  },
+  {
+    "id": "aadhaar-update",
+    "category": "social/civic",
+    "name": "UIDAI MyAadhaar Resident Self-Service Portal",
+    "who_is_eligible": "Any Aadhaar holder who needs to update mobile number, address, name, or date of birth, or download e-Aadhaar.",
+    "documents_needed": [
+      "Existing Aadhaar number",
+      "Valid Supporting Document (PAN, Voter ID, Passport, Utility bill)",
+      "Active mobile phone for OTP authentication"
+    ],
+    "how_to_apply": "1. Visit the official MyAadhaar portal (myaadhaar.uidai.gov.in).\n2. Log in with Aadhaar and OTP.\n3. Select Document Update or Address Update.\n4. For mobile number linking, book an appointment online at nearest Aadhaar Seva Kendra.",
+    "official_link": "https://myaadhaar.uidai.gov.in",
+    "last_verified": "2026-11-01",
+    "source_url": "https://myaadhaar.uidai.gov.in",
+    "latest_update_note": "Verified official resident self-service portal by UIDAI."
+  },
+  {
+    "id": "ayushman-bharat",
+    "category": "government document",
+    "name": "Ayushman Bharat PM-JAY Beneficiary Portal",
+    "who_is_eligible": "Eligible families listed under SECC database or state health schemes, providing ₹5 Lakhs annual cashless medical treatment at empanelled public and private hospitals.",
+    "documents_needed": [
+      "Aadhaar Card",
+      "Ration Card / Family ID",
+      "Mobile number linked with Aadhaar"
+    ],
+    "how_to_apply": "1. Visit the official National Health Authority Beneficiary portal (beneficiary.nha.gov.in).\n2. Enter mobile number and verify via OTP.\n3. Search family records and complete Aadhaar e-KYC.\n4. Download Ayushman Card directly.",
+    "official_link": "https://beneficiary.nha.gov.in",
+    "last_verified": "2026-11-01",
+    "source_url": "https://beneficiary.nha.gov.in",
+    "latest_update_note": "Verified active official Beneficiary portal by National Health Authority."
+  }
+]

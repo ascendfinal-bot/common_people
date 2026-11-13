@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Common People, Common AI: Personalised Problem Solver</title>
+    <meta name="description" content="Personalised problem solver for scholarships, government benefits, certificates, banking, and college/civic matters in multiple languages." />
+    <meta property="og:title" content="Common People, Common AI: Personalised Problem Solver" />
+    <meta property="og:description" content="Personalised problem solver for scholarships, government benefits, certificates, banking, and college/civic matters in multiple languages." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script>
+      // Shim WebSocket for vite-hmr in AI Studio sandbox iframe where HMR WebSocket is disabled
+      (function() {
+        if (typeof window !== 'undefined' && window.WebSocket) {
+          var OrigWebSocket = window.WebSocket;
+          window.WebSocket = function (url, protocols) {
+            var isHmr = protocols === 'vite-hmr' ||
+              (typeof url === 'string' && (url.indexOf('token=') !== -1 || url.indexOf('vite-hmr') !== -1));
+            if (isHmr) {
+              var target = new EventTarget();
+              var fakeSocket = {
+                readyState: 1, // OPEN
+                OPEN: 1,
+                CONNECTING: 0,
+                CLOSING: 2,
+                CLOSED: 3,
+                protocol: 'vite-hmr',
+                url: url,
+                send: function () {},
+                close: function () {},
+                addEventListener: function (type, listener, options) {
+                  target.addEventListener(type, listener, options);
+                },
+                removeEventListener: function (type, listener, options) {
+                  target.removeEventListener(type, listener, options);
+                },
+                dispatchEvent: function (event) {
+                  return target.dispatchEvent(event);
+                }
+              };
+              setTimeout(function () {
+                target.dispatchEvent(new Event('open'));
+              }, 10);
+              return fakeSocket;
+            }
+            return new OrigWebSocket(url, protocols);
+          };
+          window.WebSocket.prototype = OrigWebSocket.prototype;
+          window.WebSocket.OPEN = OrigWebSocket.OPEN;
+          window.WebSocket.CONNECTING = OrigWebSocket.CONNECTING;
+          window.WebSocket.CLOSING = OrigWebSocket.CLOSING;
+          window.WebSocket.CLOSED = OrigWebSocket.CLOSED;
+        }
+
+        // Global error suppression for Vite client and WebSocket messages
+        window.addEventListener('error', function (event) {
+          var msg = event?.message || '';
+          var fn = event?.filename || '';
+          if (
+            msg.indexOf('WebSocket') !== -1 ||
+            msg.indexOf('createWebSocketModuleRunnerTransport') !== -1 ||
+            fn.indexOf('@vite/client') !== -1
+          ) {
+            event.stopImmediatePropagation();
+            event.preventDefault();
+            return true;
+          }
+        }, true);
+
+        window.addEventListener('unhandledrejection', function (event) {
+          var reason = event?.reason;
+          var msg = typeof reason === 'string' ? reason : reason?.message || '';
+          if (
+            msg.indexOf('WebSocket') !== -1 ||
+            msg.indexOf('createWebSocketModuleRunnerTransport') !== -1 ||
+            (reason && reason.stack && reason.stack.indexOf('@vite/client') !== -1)
+          ) {
+            event.stopImmediatePropagation();
+            event.preventDefault();
+          }
+        }, true);
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
